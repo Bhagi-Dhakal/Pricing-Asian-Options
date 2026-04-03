@@ -1,0 +1,10 @@
+*.o
+*.d
+main
+a.out
+*.exe
+*.out
+*~
+.clang-format
+.clangd
+.DS_Store
